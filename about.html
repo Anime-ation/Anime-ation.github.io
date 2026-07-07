@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About | Anime-ation Studios</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "background": "#131313",
+                "surface": "#131313",
+                "primary": "#b6c4ff",
+                "primary-container": "#0057ff",
+                "on-primary-fixed": "#001550",
+                "on-primary-container": "#e5e8ff",
+                "on-surface": "#e2e2e2",
+                "secondary": "#c7c6c6",
+                "surface-variant": "#353535",
+                "surface-container-lowest": "#0e0e0e",
+                "surface-container-low": "#1b1b1b",
+                "surface-container": "#1f1f1f",
+                "surface-container-high": "#262626",
+                "surface-container-highest": "#353535",
+                "surface-bright": "#393939",
+                "outline": "#8f909a",
+                "outline-variant": "#434656",
+              },
+              fontFamily: {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+            },
+          },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .hero-bg-layer { transition: opacity 2s ease-in-out; }
+        .hero-text-transition { transition: opacity 1s ease-in-out, transform 1s ease-in-out; }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(19, 19, 19, 0.72);
+        }
+        .char-card-shadow { box-shadow: inset 0 -120px 80px -20px rgba(19, 19, 19, 0.9); }
+        .cinematic-shadow { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); }
+        .ghost-border { border: 1px solid rgba(67, 70, 86, 0.15); }
+        .text-glow { text-shadow: 0 0 20px rgba(182, 196, 255, 0.3); }
+        .text-shadow-lg { text-shadow: 0 4px 12px rgba(0,0,0,0.8); }
+        .hero-gradient { background: linear-gradient(to top, #131313 0%, rgba(19, 19, 19, 0.4) 50%, transparent 100%); }
+        .face-focus { object-position: center 15%; }
+        .hero-img-focus { object-position: center 25%; }
+        .hero-img { object-position: center top; }
+        .custom-scroll::-webkit-scrollbar { width: 4px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #131313; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #0057ff; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary-fixed w-full m-0 p-0 overflow-x-hidden custom-scroll">
+
+<header class="fixed top-0 left-0 w-full z-[100] glass-nav border-b border-white/5">
+    <div class="max-w-[1920px] mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
+        <a href="index.html" class="font-black tracking-tighter text-lg uppercase text-on-surface whitespace-nowrap">
+            ANIME<span class="text-primary">-</span>ATION&nbsp;<span class="text-primary">STUDIOS</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-10 text-xs font-bold uppercase tracking-[0.2em]">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <div class="relative group">
+                <a href="shows.html" class="flex items-center gap-1 hover:text-primary transition-colors">
+                    Shows <span class="material-symbols-outlined text-base">expand_more</span>
+                </a>
+                <div class="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                    <div class="glass-nav border border-white/10 rounded-xl py-3 w-64 shadow-2xl">
+                        <a href="shows.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">All Shows</a>
+                        <div class="h-px bg-white/10 my-2 mx-5"></div>
+                        <a href="till-death.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">Till Death Do Us Part</a>
+                        <a href="the-divide.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">The Divide</a>
+                        <a href="if-you-were-me.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">If You Were Me</a>
+                        <a href="emotions.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">Emotions</a>
+                        <a href="racoon-city.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">Racoon City</a>
+                    </div>
+                </div>
+            </div>
+            <a href="coming-soon.html" class="hover:text-primary transition-colors">Coming Soon</a>
+            <a href="about.html" class="text-primary">About Us</a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden text-on-surface" aria-label="Open menu" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-white/5 px-6 py-6 space-y-1 text-xs font-bold uppercase tracking-[0.2em]">
+        <a href="index.html" class="block py-3 text-on-surface">Home</a>
+        <a href="shows.html" class="block py-3 text-on-surface">All Shows</a>
+        <div class="pl-4 border-l border-white/10 space-y-1">
+            <a href="till-death.html" class="block py-2 text-[11px] text-secondary">Till Death Do Us Part</a>
+            <a href="the-divide.html" class="block py-2 text-[11px] text-secondary">The Divide</a>
+            <a href="if-you-were-me.html" class="block py-2 text-[11px] text-secondary">If You Were Me</a>
+            <a href="emotions.html" class="block py-2 text-[11px] text-secondary">Emotions</a>
+            <a href="racoon-city.html" class="block py-2 text-[11px] text-secondary">Racoon City</a>
+        </div>
+        <a href="coming-soon.html" class="block py-3 text-on-surface">Coming Soon</a>
+        <a href="about.html" class="block py-3 text-primary">About Us</a>
+    </div>
+</header>
+<main class="relative w-full">
+    <section class="min-h-screen relative flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover opacity-40 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ9Z2D1KlgihRDBPVSItESMUu2fzfZCoG4YNzXmOpClAzfBqZJ_UiouKN7iMRB9O4TN6FrYsCWTEI_N50FmXeasPjh-BCRtXr05o-PfjiS0tpYKGfiXoluka2STFysZlYGSjjl9Sr9lUtABKfS9CdjOYLBpGqPwgYVPRj3wDQQHQ_6LQ_tyV6Cn_8zSWMU65Ht0VcP8GeOjExZUlIvw6heSZhd1WehhKK7QAsB0kAkfchqxd_aW9QpzlatFATNlri6obdiRgL5EQMV" alt="Studio Interior"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/80"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl pt-16">
+            <div class="inline-block px-4 py-1 mb-8 border border-outline-variant/20 rounded-full bg-surface-container/30 backdrop-blur-md">
+                <span class="text-[10px] uppercase tracking-[0.3em] text-primary font-bold">Cinematic Excellence</span>
+            </div>
+            <h1 class="text-6xl md:text-9xl font-black uppercase mb-8 text-on-surface tracking-tighter leading-[0.9]">
+                Bringing <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary to-primary-container">Dreams to Life</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-secondary max-w-2xl mx-auto font-light leading-relaxed">
+                We are the architects of the unseen&mdash;filmmakers and writers dedicated to redefining the limits of cinematic storytelling through immersive, world-building narratives.
+            </p>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-50">
+            <span class="text-[10px] uppercase tracking-widest">Scroll to Explore</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 bg-surface-container-low relative">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7">
+                <h2 class="text-xs uppercase tracking-[0.4em] text-primary mb-6">Our Philosophy</h2>
+                <p class="text-4xl md:text-6xl font-bold text-on-surface leading-[1.1] mb-10 tracking-tight">
+                    A collective of visionaries dedicated to the art of cinematic storytelling.
+                </p>
+            </div>
+            <div class="md:col-span-5">
+                <div class="space-y-6 text-lg text-secondary leading-relaxed border-l border-outline-variant/20 pl-8">
+                    <p>
+                        From the industrial grit of the Lowercity to the psychological depths of memory and loss, we craft narratives that resonate. Our mission is to transform bold visions into cinematic reality, exploring the divides that separate us and the empathy that unites us.
+                    </p>
+                    <p>
+                        At Anime-ation Studios, we believe every pixel holds a soul. We don't just produce content; we create legacies that challenge perspective and redefine modern cinema.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+            <div class="md:col-span-2 row-span-2 relative rounded-xl overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvVaPqDsJgZB33szaL6iwtFJW_kTWSUcUQZCm6VMXcjjgJDiiBG9ReTiQUmfrTbnS4UMOGB8q6HKysvjpGB5kahQqy7HfZFhfi0y_1qOpmJafVNMSYb8-9NN2y2a600kfZXXaWjL2QyQvUG5jrv5NQc0TICQQoz65pK4CARFdjAJ8kuPMCDD9OeCRCOE-okg3YTXuMeZrqI28Mq3kwSxLdBdpnoHP4hHsIqhtRrsz37sWHRehgVQLgNDWDQV_CrCCQq_fEBb9ImKmi" alt="Production"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                <div class="absolute bottom-8 left-8">
+                    <span class="text-xs uppercase tracking-widest text-primary">Production</span>
+                    <h3 class="text-2xl font-bold mt-2 text-white">Precision in Every Frame</h3>
+                </div>
+            </div>
+            <div class="relative rounded-xl overflow-hidden group">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV4-okkUpjsndzVgAA6bBEz2K6Q9wkgpDaYk2gouMt1nTJBKQ3fCUfREyMXqx94J57dsC9m0vfC9jnmHViZuqHE6g8tsfv7SdARuQ8Cc9A1nPu7LzzefVkwr7iRfC8TzyuaPn2m_JaLWq5zBu513E1LsMhjJw3t6r2O-eKxgYlfgpbpokPp-vjIPhMlmvO-o5d1NqHdg7HKTHb5xClX8eQUcMJ7VcvtyGA7JHotUTSrdB-iUgVIULSENH9IzcAOEdL0t3MiYVCzV7O" alt="Storytelling"/>
+                <div class="absolute inset-0 bg-black/40"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <h3 class="text-xl font-bold uppercase tracking-widest text-white">Storytelling</h3>
+                </div>
+            </div>
+            <div class="relative rounded-xl overflow-hidden group bg-surface-container">
+                <div class="p-8 h-full flex flex-col justify-between">
+                    <span class="material-symbols-outlined text-primary text-4xl">movie_edit</span>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Post-Production</h3>
+                        <p class="text-sm text-secondary">Advanced 8K color grading and immersive Dolby Atmos sound design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 bg-surface-container-low/50 border-t border-outline-variant/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-end">
+                <div class="flex flex-col md:flex-row gap-10 items-center md:items-start">
+                    <div class="w-64 h-80 flex-shrink-0 relative overflow-hidden rounded-xl bg-surface-container shadow-2xl">
+                        <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANOJF8Y30jcqCGJa1Iu6ssOCnYu72Mk4tbavatJi4_oW49J70l7nem3OlWLy3QDcxt2rM6_rns-ZtFy-m4k3AhNIhpxTd0b6SJOX3QJ5EFxEkxaUVDCRnVHG29lvVvipFTB3y67cFZcC6lPz-w_QpohOlcMJDl7zkbVOd4PSVRW3GEohPB5A7BFehEsANVPBY0-LPPJ4xOatdRkFDRloPt4JDYbGww3VMmNXKdYFecf0VxQWBEoaw_aTOY2fL_KcFLO8_MiB75UWuV" alt="OLA"/>
+                        <div class="absolute inset-0 border border-white/10 rounded-xl pointer-events-none"></div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="text-xs uppercase tracking-[0.4em] text-primary mb-2">The Visionary</h4>
+                        <h3 class="text-5xl font-black uppercase mb-1">OLA</h3>
+                        <p class="text-primary font-medium mb-6">Founder &amp; Creative Director</p>
+                        <p class="text-secondary leading-relaxed mb-8 italic">
+                            With a passion for high-concept storytelling and technical precision, Ola leads a team of visionaries dedicated to pushing the boundaries of what is possible on the silver screen.
+                        </p>
+                        <div class="flex gap-4">
+                            <a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-container transition-colors" href="index.html" aria-label="Home">
+                                <span class="material-symbols-outlined text-sm">public</span>
+                            </a>
+                            <a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary-container transition-colors" href="shows.html" aria-label="Shows">
+                                <span class="material-symbols-outlined text-sm">video_library</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-surface-container p-12 rounded-2xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-[80px] rounded-full -mr-16 -mt-16"></div>
+                    <h3 class="text-3xl font-bold mb-8">Get in Touch</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">alternate_email</span>
+                            </div>
+                            <div>
+                                <p class="text-[10px] uppercase tracking-widest text-secondary">Email</p>
+                                <p class="text-lg font-medium">Okehinde@anime-ation.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">call</span>
+                            </div>
+                            <div>
+                                <p class="text-[10px] uppercase tracking-widest text-secondary">Phone</p>
+                                <p class="text-lg font-medium">204-730-4399</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div>
+                                <p class="text-[10px] uppercase tracking-widest text-secondary">Studio</p>
+                                <p class="text-lg font-medium">Anime-ation Studios HQ</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="mailto:Okehinde@anime-ation.com" class="mt-10 block text-center w-full py-4 bg-gradient-to-r from-primary to-primary-container text-[#001550] font-bold rounded-md hover:shadow-[0_0_20px_rgba(0,87,255,0.3)] transition-all">
+                        Start a Project
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-[#131313] w-full pt-16 pb-10 px-8 border-t border-[#434656]/15">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 mb-12">
+        <a href="index.html" class="font-black tracking-tighter text-xl uppercase">ANIME<span class="text-primary">-</span>ATION <span class="text-primary">STUDIOS</span></a>
+        <nav class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-[10px] font-bold uppercase tracking-[0.25em] text-secondary">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <a href="shows.html" class="hover:text-primary transition-colors">Shows</a>
+            <a href="coming-soon.html" class="hover:text-primary transition-colors">Coming Soon</a>
+            <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+        </nav>
+    </div>
+    <p class="text-center text-[10px] tracking-[0.3em] uppercase text-[#c7c6c6] opacity-60">&copy; 2026 ANIME-ATION STUDIOS. ALL RIGHTS RESERVED.</p>
+</footer>
+</body>
+</html>

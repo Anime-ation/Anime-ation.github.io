@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Emotions | Anime-ation Studios</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "background": "#131313",
+                "surface": "#131313",
+                "primary": "#b6c4ff",
+                "primary-container": "#0057ff",
+                "on-primary-fixed": "#001550",
+                "on-primary-container": "#e5e8ff",
+                "on-surface": "#e2e2e2",
+                "secondary": "#c7c6c6",
+                "surface-variant": "#353535",
+                "surface-container-lowest": "#0e0e0e",
+                "surface-container-low": "#1b1b1b",
+                "surface-container": "#1f1f1f",
+                "surface-container-high": "#262626",
+                "surface-container-highest": "#353535",
+                "surface-bright": "#393939",
+                "outline": "#8f909a",
+                "outline-variant": "#434656",
+              },
+              fontFamily: {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+            },
+          },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .hero-bg-layer { transition: opacity 2s ease-in-out; }
+        .hero-text-transition { transition: opacity 1s ease-in-out, transform 1s ease-in-out; }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(19, 19, 19, 0.72);
+        }
+        .char-card-shadow { box-shadow: inset 0 -120px 80px -20px rgba(19, 19, 19, 0.9); }
+        .cinematic-shadow { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); }
+        .ghost-border { border: 1px solid rgba(67, 70, 86, 0.15); }
+        .text-glow { text-shadow: 0 0 20px rgba(182, 196, 255, 0.3); }
+        .text-shadow-lg { text-shadow: 0 4px 12px rgba(0,0,0,0.8); }
+        .hero-gradient { background: linear-gradient(to top, #131313 0%, rgba(19, 19, 19, 0.4) 50%, transparent 100%); }
+        .face-focus { object-position: center 15%; }
+        .hero-img-focus { object-position: center 25%; }
+        .hero-img { object-position: center top; }
+        .custom-scroll::-webkit-scrollbar { width: 4px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #131313; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #0057ff; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary-fixed w-full m-0 p-0 overflow-x-hidden custom-scroll">
+
+<header class="fixed top-0 left-0 w-full z-[100] glass-nav border-b border-white/5">
+    <div class="max-w-[1920px] mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
+        <a href="index.html" class="font-black tracking-tighter text-lg uppercase text-on-surface whitespace-nowrap">
+            ANIME<span class="text-primary">-</span>ATION&nbsp;<span class="text-primary">STUDIOS</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-10 text-xs font-bold uppercase tracking-[0.2em]">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <div class="relative group">
+                <a href="shows.html" class="flex items-center gap-1 text-primary">
+                    Shows <span class="material-symbols-outlined text-base">expand_more</span>
+                </a>
+                <div class="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                    <div class="glass-nav border border-white/10 rounded-xl py-3 w-64 shadow-2xl">
+                        <a href="shows.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">All Shows</a>
+                        <div class="h-px bg-white/10 my-2 mx-5"></div>
+                        <a href="till-death.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">Till Death Do Us Part</a>
+                        <a href="the-divide.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">The Divide</a>
+                        <a href="if-you-were-me.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">If You Were Me</a>
+                        <a href="emotions.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-primary hover:bg-white/5 transition-colors">Emotions</a>
+                        <a href="racoon-city.html" class="block px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest text-on-surface hover:text-primary hover:bg-white/5 transition-colors">Racoon City</a>
+                    </div>
+                </div>
+            </div>
+            <a href="coming-soon.html" class="hover:text-primary transition-colors">Coming Soon</a>
+            <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden text-on-surface" aria-label="Open menu" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-white/5 px-6 py-6 space-y-1 text-xs font-bold uppercase tracking-[0.2em]">
+        <a href="index.html" class="block py-3 text-on-surface">Home</a>
+        <a href="shows.html" class="block py-3 text-primary">All Shows</a>
+        <div class="pl-4 border-l border-white/10 space-y-1">
+            <a href="till-death.html" class="block py-2 text-[11px] text-secondary">Till Death Do Us Part</a>
+            <a href="the-divide.html" class="block py-2 text-[11px] text-secondary">The Divide</a>
+            <a href="if-you-were-me.html" class="block py-2 text-[11px] text-secondary">If You Were Me</a>
+            <a href="emotions.html" class="block py-2 text-[11px] text-primary">Emotions</a>
+            <a href="racoon-city.html" class="block py-2 text-[11px] text-secondary">Racoon City</a>
+        </div>
+        <a href="coming-soon.html" class="block py-3 text-on-surface">Coming Soon</a>
+        <a href="about.html" class="block py-3 text-on-surface">About Us</a>
+    </div>
+</header>
+<main class="w-full">
+    <section class="relative h-screen w-full flex items-end overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Emotions Backdrop" class="w-full h-full object-cover hero-img" src="https://github.com/Kenny-d4/Site-Images/blob/main/Emotions-logo.png?raw=true"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-8 pb-32">
+            <div class="max-w-3xl">
+                <div class="flex items-center gap-4 mb-6 flex-wrap">
+                    <span class="label-md uppercase tracking-[0.2em] text-primary font-bold">An Anime-ation Studios Original</span>
+                    <span class="w-12 h-[1px] bg-outline-variant/30"></span>
+                    <span class="label-md uppercase tracking-[0.2em] text-secondary text-sm">Supernatural Drama</span>
+                </div>
+                <h1 class="text-7xl md:text-9xl font-bold tracking-tighter text-on-surface mb-8 leading-tight uppercase">Emotions</h1>
+                <p class="text-xl md:text-2xl text-secondary font-body leading-relaxed mb-12 max-w-2xl">
+                    Some inheritances can't be spent. In the quiet city of Sundale, Tobi deciphers the supernatural relics left behind by his vanished parents&mdash;while trying to survive something even stranger: high school.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="coming-soon.html" class="px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-[#001550] font-bold rounded-md flex items-center gap-3 hover:shadow-[0_0_20px_rgba(182,196,255,0.3)] transition-all active:scale-95">
+                        <span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>notifications</span>
+                        NOTIFY ME
+                    </a>
+                    <span class="px-10 py-4 glass-nav ghost-border text-on-surface rounded-md font-bold uppercase tracking-wider text-sm flex items-center">Premiering 2027</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-surface-container-low py-32 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+            <div class="lg:col-span-7">
+                <h2 class="label-md uppercase tracking-[0.3em] text-primary mb-12">The Synopsis</h2>
+                <div class="space-y-8">
+                    <p class="text-3xl font-light text-on-surface leading-snug">
+                        Tobi's parents were the world's most renowned mediums. Then, one autumn night, they simply weren't anywhere at all.
+                    </p>
+                    <p class="text-lg text-secondary leading-relaxed font-body">
+                        Left with a house full of sealed relics and questions no adult will answer, Tobi enrolls at Sakura Academy in the Canadian city of Sundale and tries to pass for ordinary. But the relics respond to feeling&mdash;grief opens one, anger wakes another&mdash;and every emotion he can't control pulls him deeper into the legacy his parents left behind. With his friends drawn into the mystery, Tobi must learn the hardest lesson his parents never got to teach him: the line between the living and the departed runs straight through the heart.
+                    </p>
+                </div>
+            </div>
+            <div class="lg:col-span-4 lg:col-start-9 space-y-12">
+                <div>
+                    <h3 class="label-sm uppercase tracking-widest text-outline mb-4">Themes</h3>
+                    <p class="text-2xl text-on-surface font-medium uppercase tracking-tighter">Grief, Legacy, &amp; First Love</p>
+                </div>
+                <div>
+                    <h3 class="label-sm uppercase tracking-widest text-outline mb-4">Status</h3>
+                    <p class="text-2xl text-on-surface font-medium uppercase tracking-tighter">In Production &mdash; 2027</p>
+                </div>
+                <div class="pt-8 border-t border-outline-variant/15">
+                    <div class="flex flex-col">
+                        <span class="text-4xl font-bold text-primary tracking-tighter uppercase">Feature Film</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-20">
+                <h2 class="label-md uppercase tracking-[0.3em] text-primary mb-4">The Ensemble</h2>
+                <h3 class="text-5xl font-bold tracking-tight uppercase">The Students of Sakura Academy</h3>
+                <p class="text-secondary text-sm mt-4 uppercase tracking-widest opacity-60">Character reveals coming soon</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div class="group relative aspect-[16/9] overflow-hidden rounded-lg bg-gradient-to-br from-surface-container via-surface-container-low to-[#0a1030]">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-[12rem] font-black text-primary/5 select-none leading-none">T</span>
+                    </div>
+                    <div class="absolute top-8 right-8 opacity-30 group-hover:opacity-70 transition-opacity">
+                        <span class="material-symbols-outlined text-6xl text-primary">visibility_off</span>
+                    </div>
+                    <div class="absolute inset-0 char-card-shadow"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 md:p-12">
+                        <p class="label-sm uppercase tracking-widest text-primary mb-2">Lead / The Inheritor</p>
+                        <h4 class="text-4xl md:text-5xl font-black text-on-surface uppercase tracking-tighter">Tobi</h4>
+                        <p class="mt-4 text-secondary max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            The son of the world's greatest mediums, hiding a house full of secrets behind a transfer student's smile. Every relic he unseals brings him one step closer to what happened to his parents.
+                        </p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[16/9] overflow-hidden rounded-lg bg-gradient-to-br from-surface-container via-surface-container-low to-[#2a0a20]">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-[12rem] font-black text-primary/5 select-none leading-none">S</span>
+                    </div>
+                    <div class="absolute top-8 right-8 opacity-30 group-hover:opacity-70 transition-opacity">
+                        <span class="material-symbols-outlined text-6xl text-primary">favorite</span>
+                    </div>
+                    <div class="absolute inset-0 char-card-shadow"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 md:p-12">
+                        <p class="label-sm uppercase tracking-widest text-primary mb-2">Lead / The Light</p>
+                        <h4 class="text-4xl md:text-5xl font-black text-on-surface uppercase tracking-tighter">Shela</h4>
+                        <p class="mt-4 text-secondary max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            The first person at Sakura Academy to see past Tobi's carefully ordinary act&mdash;and the one feeling he can't afford to have, because the relics answer to the heart.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-gradient-to-b from-surface-container to-surface-container-lowest">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-[10rem] font-black text-primary/5 select-none leading-none">A</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8">
+                        <p class="label-xs uppercase tracking-widest text-primary mb-1">The Loyal</p>
+                        <h4 class="text-2xl font-bold text-on-surface uppercase">Adam</h4>
+                        <p class="text-xs text-secondary mt-2 opacity-0 group-hover:opacity-100 transition-opacity">Tobi's first friend in Sundale, whose easy humour hides how much he notices&mdash;including things Tobi wishes he wouldn't.</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-gradient-to-b from-surface-container to-surface-container-lowest">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-[10rem] font-black text-primary/5 select-none leading-none">D</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8">
+                        <p class="label-xs uppercase tracking-widest text-primary mb-1">The Skeptic</p>
+                        <h4 class="text-2xl font-bold text-on-surface uppercase">Daina</h4>
+                        <p class="text-xs text-secondary mt-2 opacity-0 group-hover:opacity-100 transition-opacity">Sharp-tongued and sharper-eyed, Daina doesn't believe in ghosts. The relics are about to take that personally.</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-gradient-to-b from-surface-container to-surface-container-lowest">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-[10rem] font-black text-primary/5 select-none leading-none">R</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8">
+                        <p class="label-xs uppercase tracking-widest text-primary mb-1">The Mentor</p>
+                        <h4 class="text-2xl font-bold text-on-surface uppercase">Professor Roberson</h4>
+                        <p class="text-xs text-secondary mt-2 opacity-0 group-hover:opacity-100 transition-opacity">A Sakura Academy teacher who seems to know far more about Tobi's parents&mdash;and their disappearance&mdash;than he lets on.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 bg-surface-container-lowest">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="lg:w-1/2">
+                    <h2 class="label-md uppercase tracking-[0.3em] text-primary mb-8">Atmosphere</h2>
+                    <h3 class="text-6xl font-black mb-12 leading-tight uppercase">Skies That <br/> Remember</h3>
+                    <p class="text-xl text-secondary leading-relaxed mb-8">
+                        Painted twilight skies, light-drenched classrooms, and the hush of a Canadian city where the veil between worlds is thin. Every frame of Sundale is built to hold a feeling.
+                    </p>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="relative rounded-lg overflow-hidden cinematic-shadow">
+                        <img alt="Emotions key art" class="w-full object-cover" src="https://github.com/Kenny-d4/Site-Images/blob/main/Emotions-logo.png?raw=true"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-[#131313] w-full pt-16 pb-10 px-8 border-t border-[#434656]/15">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 mb-12">
+        <a href="index.html" class="font-black tracking-tighter text-xl uppercase">ANIME<span class="text-primary">-</span>ATION <span class="text-primary">STUDIOS</span></a>
+        <nav class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-[10px] font-bold uppercase tracking-[0.25em] text-secondary">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <a href="shows.html" class="hover:text-primary transition-colors">Shows</a>
+            <a href="coming-soon.html" class="hover:text-primary transition-colors">Coming Soon</a>
+            <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+        </nav>
+    </div>
+    <p class="text-center text-[10px] tracking-[0.3em] uppercase text-[#c7c6c6] opacity-60">&copy; 2026 ANIME-ATION STUDIOS. ALL RIGHTS RESERVED.</p>
+</footer>
+</body>
+</html>
